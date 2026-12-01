@@ -4,13 +4,21 @@ import { BsArrowRightCircle } from 'react-icons/bs'
 
 const experiences = [
   {
-    role: "MERN Stack Developer",
+    role: "Full Stack Developer",
+    company: "Soft Standards, Lahore",
+    period: "Jun 2026 – Present",
+    type: "Full-Time",
+    points: [
+      "Building and maintaining full-stack web applications using React.js, Next.js, Node.js, and MongoDB/PostgreSQL.",
+    ],
+  },
+  {
+    role: "Full Stack Developer",
     company: "Hello Future Technologies, Lahore",
-    period: "Jan 2025 – Present",
+    period: "Jan 2025 – May 2026",
     type: "Full-Time",
     points: [
       "Developed and maintained full-stack web applications using React.js, Next.js, Node.js, and PostgreSQL, writing clean, well-documented, and maintainable code.",
-      "Collaborated with developers and AI engineers to deliver scalable, AI-powered features on schedule.",
     ],
   },
 ]
@@ -30,7 +38,7 @@ const Experience = () => {
           <div className="flex items-center gap-4 mt-6">
             <p className="text-gray-400">Where I've worked and what I've built</p>
             <span className="px-3 py-1 bg-pink-600/20 border border-pink-500/40 rounded-full text-pink-300 text-sm font-semibold whitespace-nowrap">
-              1+ Years Experience
+              1.5+ Years Experience
             </span>
           </div>
         </div>

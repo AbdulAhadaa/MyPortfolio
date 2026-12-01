@@ -10,9 +10,9 @@ const Home = () => {
         <h1 className='text-4xl sm:text-7xl font-bold text-[#ccd6f6]'>
           Abdul Ahad
         </h1>
-        <h2 className='text-4xl sm:text-7xl font-bold text-[#8892b0]'>MERN Stack Developer</h2>
+        <h2 className='text-4xl sm:text-7xl font-bold text-[#8892b0]'>Full Stack Developer</h2>
         <p className='text-[#8892b0] py-4 max-w-[700px]'>
-          MERN Stack Developer with 1+ year of experience building web applications and AI-driven automation solutions. I work with React.js, Next.js, Node.js, and TypeScript, and integrate LLMs into production workflows.
+          Full Stack Developer with 1.5+ years of experience building web applications and AI-driven automation solutions. I work with React.js, Next.js, Node.js, and TypeScript, and integrate LLMs into production workflows.
         </p>
         <div className='sm:flex '>
           <Link to='work'>

@@ -45,7 +45,7 @@ const Contact = () => {
             </div>
             <div>
               <p className='text-xs text-gray-500 mb-1 uppercase tracking-wider'>Location</p>
-              <p className='text-white text-sm font-medium group-hover:text-pink-400 transition-colors duration-300'>254R, Block, Model Town, Lahore</p>
+              <p className='text-white text-sm font-medium group-hover:text-pink-400 transition-colors duration-300'>House 303f, Street 33, F-11/2, Islamabad</p>
             </div>
           </div>
 

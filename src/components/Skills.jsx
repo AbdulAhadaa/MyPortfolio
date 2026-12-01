@@ -15,8 +15,8 @@ import python from "../images/python.svg"
 import nestjs from "../images/nestjs.svg"
 import fastapi from "../images/fastapi.svg"
 import openai from "../images/openai.svg"
-import docker from "../images/docker.svg"
-import firebase from "../images/firebase.svg"
+import mysql from "../images/mysql.svg"
+import supabase from "../images/supabase.svg"
 
 const skills = [
   { name: "React JS", src: react },
@@ -33,9 +33,9 @@ const skills = [
   { name: "FastAPI", src: fastapi },
   { name: "MongoDB", src: mongodb },
   { name: "PostgreSQL", src: postgresql },
+  { name: "MySQL", src: mysql },
+  { name: "Supabase", src: supabase },
   { name: "OpenAI / LLMs", src: openai },
-  { name: "Docker", src: docker },
-  { name: "Firebase", src: firebase },
   { name: "Github", src: github },
 ]
 

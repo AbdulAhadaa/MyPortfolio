@@ -20,7 +20,7 @@ const About = () => {
               <p>Hi. I'm Abdul Ahad, nice to meet you. Please take a look around.</p>
             </div>
             <div>
-              <p>MERN Stack Developer with 1+ year of experience building web applications and AI-driven automation solutions. Proficient in React.js, Next.js, Node.js, and TypeScript, with hands-on expertise integrating LLMs (OpenAI/OpenRouter) into production workflows. Skilled in PostgreSQL, MongoDB, and RESTful API design, with experience implementing secure authentication, payment integrations, and scalable backend systems. Comfortable working with JWT, Supabase, CI/CD, and Git-based workflows, with a strong focus on writing clean code.</p>  
+              <p>Full Stack Developer with 1.5+ years of experience building web applications and AI-driven automation solutions. Proficient in React.js, Next.js, Node.js, and TypeScript, with hands-on expertise integrating LLMs (OpenAI/OpenRouter) into production workflows. Skilled in PostgreSQL, MongoDB, MySQL, and RESTful API design, with experience implementing secure authentication, payment integrations, and scalable backend systems. Comfortable working with JWT, Supabase, CI/CD, and Git-based workflows, with a strong focus on writing clean, maintainable code.</p>  
             </div>
 
     </div>
